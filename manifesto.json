@@ -1,5 +1,5 @@
 {
-  "versao": "conteudo-20261209-2003",
+  "versao": "conteudo-20261209-2324",
   "servidor": {
     "nome": "Alvorada RP",
     "endereco": "127.0.0.1:27015"
@@ -172,19 +172,19 @@
           "caminho": "locales/af_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-af_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/af_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-af_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/af_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-af_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/am.pak",
@@ -196,19 +196,19 @@
           "caminho": "locales/am_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-am_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/am_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-am_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/am_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-am_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ar.pak",
@@ -220,19 +220,19 @@
           "caminho": "locales/ar_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ar_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ar_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ar_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ar_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ar_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/bg.pak",
@@ -244,19 +244,19 @@
           "caminho": "locales/bg_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-bg_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/bg_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-bg_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/bg_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-bg_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/bn.pak",
@@ -268,19 +268,19 @@
           "caminho": "locales/bn_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-bn_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/bn_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-bn_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/bn_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-bn_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ca.pak",
@@ -292,19 +292,19 @@
           "caminho": "locales/ca_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ca_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ca_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ca_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ca_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ca_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/cs.pak",
@@ -316,19 +316,19 @@
           "caminho": "locales/cs_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-cs_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/cs_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-cs_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/cs_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-cs_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/da.pak",
@@ -340,19 +340,19 @@
           "caminho": "locales/da_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-da_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/da_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-da_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/da_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-da_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/de.pak",
@@ -364,19 +364,19 @@
           "caminho": "locales/de_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-de_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/de_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-de_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/de_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-de_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/el.pak",
@@ -388,19 +388,19 @@
           "caminho": "locales/el_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-el_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/el_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-el_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/el_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-el_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/en-GB.pak",
@@ -412,19 +412,19 @@
           "caminho": "locales/en-GB_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-en-GB_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/en-GB_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-en-GB_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/en-GB_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-en-GB_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/en-US.pak",
@@ -436,19 +436,19 @@
           "caminho": "locales/en-US_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-en-US_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/en-US_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-en-US_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/en-US_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-en-US_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/es-419.pak",
@@ -460,19 +460,19 @@
           "caminho": "locales/es-419_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-es-419_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/es-419_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-es-419_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/es-419_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-es-419_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/es.pak",
@@ -484,19 +484,19 @@
           "caminho": "locales/es_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-es_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/es_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-es_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/es_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-es_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/et.pak",
@@ -508,19 +508,19 @@
           "caminho": "locales/et_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-et_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/et_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-et_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/et_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-et_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fa.pak",
@@ -532,19 +532,19 @@
           "caminho": "locales/fa_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fa_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fa_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fa_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fa_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fa_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fi.pak",
@@ -556,19 +556,19 @@
           "caminho": "locales/fi_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fi_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fi_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fi_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fi_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fi_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fil.pak",
@@ -580,19 +580,19 @@
           "caminho": "locales/fil_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fil_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fil_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fil_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fil_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fil_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fr.pak",
@@ -604,19 +604,19 @@
           "caminho": "locales/fr_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fr_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fr_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fr_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/fr_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-fr_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/gu.pak",
@@ -628,19 +628,19 @@
           "caminho": "locales/gu_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-gu_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/gu_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-gu_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/gu_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-gu_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/he.pak",
@@ -652,19 +652,19 @@
           "caminho": "locales/he_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-he_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/he_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-he_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/he_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-he_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/hi.pak",
@@ -676,19 +676,19 @@
           "caminho": "locales/hi_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-hi_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/hi_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-hi_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/hi_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-hi_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/hr.pak",
@@ -700,19 +700,19 @@
           "caminho": "locales/hr_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-hr_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/hr_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-hr_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/hr_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-hr_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/hu.pak",
@@ -724,19 +724,19 @@
           "caminho": "locales/hu_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-hu_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/hu_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-hu_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/hu_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-hu_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/id.pak",
@@ -748,19 +748,19 @@
           "caminho": "locales/id_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-id_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/id_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-id_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/id_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-id_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/it.pak",
@@ -772,19 +772,19 @@
           "caminho": "locales/it_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-it_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/it_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-it_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/it_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-it_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ja.pak",
@@ -796,19 +796,19 @@
           "caminho": "locales/ja_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ja_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ja_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ja_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ja_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ja_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/kn.pak",
@@ -820,19 +820,19 @@
           "caminho": "locales/kn_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-kn_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/kn_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-kn_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/kn_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-kn_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ko.pak",
@@ -844,19 +844,19 @@
           "caminho": "locales/ko_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ko_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ko_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ko_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ko_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ko_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/lt.pak",
@@ -868,19 +868,19 @@
           "caminho": "locales/lt_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-lt_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/lt_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-lt_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/lt_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-lt_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/lv.pak",
@@ -892,19 +892,19 @@
           "caminho": "locales/lv_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-lv_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/lv_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-lv_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/lv_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-lv_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ml.pak",
@@ -916,19 +916,19 @@
           "caminho": "locales/ml_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ml_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ml_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ml_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ml_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ml_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/mr.pak",
@@ -940,19 +940,19 @@
           "caminho": "locales/mr_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-mr_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/mr_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-mr_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/mr_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-mr_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ms.pak",
@@ -964,19 +964,19 @@
           "caminho": "locales/ms_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ms_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ms_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ms_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ms_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ms_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/nb.pak",
@@ -988,19 +988,19 @@
           "caminho": "locales/nb_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-nb_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/nb_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-nb_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/nb_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-nb_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/nl.pak",
@@ -1012,19 +1012,19 @@
           "caminho": "locales/nl_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-nl_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/nl_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-nl_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/nl_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-nl_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/pl.pak",
@@ -1036,19 +1036,19 @@
           "caminho": "locales/pl_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-pl_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/pl_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-pl_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/pl_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-pl_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/pt-BR.pak",
@@ -1060,19 +1060,19 @@
           "caminho": "locales/pt-BR_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-pt-BR_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/pt-BR_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-pt-BR_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/pt-BR_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-pt-BR_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/pt-PT.pak",
@@ -1084,19 +1084,19 @@
           "caminho": "locales/pt-PT_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-pt-PT_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/pt-PT_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-pt-PT_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/pt-PT_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-pt-PT_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ro.pak",
@@ -1108,19 +1108,19 @@
           "caminho": "locales/ro_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ro_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ro_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ro_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ro_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ro_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ru.pak",
@@ -1132,19 +1132,19 @@
           "caminho": "locales/ru_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ru_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ru_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ru_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ru_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ru_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sk.pak",
@@ -1156,19 +1156,19 @@
           "caminho": "locales/sk_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sk_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sk_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sk_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sk_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sk_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sl.pak",
@@ -1180,19 +1180,19 @@
           "caminho": "locales/sl_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sl_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sl_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sl_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sl_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sl_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sr.pak",
@@ -1204,19 +1204,19 @@
           "caminho": "locales/sr_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sr_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sr_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sr_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sr_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sr_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sv.pak",
@@ -1228,19 +1228,19 @@
           "caminho": "locales/sv_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sv_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sv_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sv_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sv_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sv_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sw.pak",
@@ -1252,19 +1252,19 @@
           "caminho": "locales/sw_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sw_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sw_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sw_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/sw_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-sw_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ta.pak",
@@ -1276,19 +1276,19 @@
           "caminho": "locales/ta_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ta_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ta_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ta_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ta_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ta_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/te.pak",
@@ -1300,19 +1300,19 @@
           "caminho": "locales/te_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-te_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/te_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-te_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/te_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-te_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/th.pak",
@@ -1324,19 +1324,19 @@
           "caminho": "locales/th_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-th_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/th_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-th_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/th_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-th_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/tr.pak",
@@ -1348,19 +1348,19 @@
           "caminho": "locales/tr_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-tr_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/tr_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-tr_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/tr_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-tr_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/uk.pak",
@@ -1372,19 +1372,19 @@
           "caminho": "locales/uk_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-uk_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/uk_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-uk_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/uk_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-uk_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ur.pak",
@@ -1396,19 +1396,19 @@
           "caminho": "locales/ur_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ur_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ur_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ur_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/ur_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-ur_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/vi.pak",
@@ -1420,19 +1420,19 @@
           "caminho": "locales/vi_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-vi_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/vi_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-vi_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/vi_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-vi_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/zh-CN.pak",
@@ -1444,19 +1444,19 @@
           "caminho": "locales/zh-CN_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-CN_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/zh-CN_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-CN_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/zh-CN_NEUTER.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-CN_NEUTER.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/zh-TW.pak",
@@ -1468,13 +1468,13 @@
           "caminho": "locales/zh-TW_FEMININE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_FEMININE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/zh-TW_MASCULINE.pak",
           "tamanho": 18,
           "sha256": "ca73097bd968b363b7145e86b64f3c595e533808b0763dc8863a27fc363cfa51",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_MASCULINE.pak"
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ca73097bd968-zh-TW_NEUTER.pak"
         },
         {
           "caminho": "locales/zh-TW_NEUTER.pak",
@@ -1559,6 +1559,96 @@
           "tamanho": 982528,
           "sha256": "0ed3135e3607bd8f4cd0cda5f13f2e64942703b471c245443b084f11fdb71e57",
           "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-0ed3135e3607-vulkan-1.dll"
+        }
+      ]
+    },
+    {
+      "id": "voz",
+      "nome": "Magias por voz",
+      "destino": "app",
+      "pasta": "voz",
+      "pacote": true,
+      "arquivos": [
+        {
+          "caminho": "voz-81c8de07601d.zip",
+          "tamanho": 110525195,
+          "sha256": "81c8de07601d5f993a45a5e0ae18b23d4541b95446210daafd78e3194bf81044",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-81c8de07601d.zip",
+          "pacote": true
+        }
+      ]
+    },
+    {
+      "id": "voz-modelo",
+      "nome": "Modelo de voz",
+      "destino": "app",
+      "pasta": "voz/modelo",
+      "arquivos": [
+        {
+          "caminho": ".cache/huggingface/.gitignore",
+          "tamanho": 1,
+          "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-684888c0ebb1-.gitignore"
+        },
+        {
+          "caminho": ".cache/huggingface/CACHEDIR.TAG",
+          "tamanho": 195,
+          "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-e8893e2dcb3f-CACHEDIR.TAG"
+        },
+        {
+          "caminho": ".cache/huggingface/download/config.json.metadata",
+          "tamanho": 104,
+          "sha256": "141c0e6851e888bf9fe61f6bff6336051c0dfd726edec809abad41b4c5035697",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-141c0e6851e8-config.json.metadata"
+        },
+        {
+          "caminho": ".cache/huggingface/download/model.bin.metadata",
+          "tamanho": 126,
+          "sha256": "fbb13e2d80b5b16ad50fc47abf037eacbe9295cf88e1be1b2b09f21f5e0b3e73",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-fbb13e2d80b5-model.bin.metadata"
+        },
+        {
+          "caminho": ".cache/huggingface/download/tokenizer.json.metadata",
+          "tamanho": 104,
+          "sha256": "877718244efe35b36f4115bc9a1341bdee140cd70cb4ca118df14d8172a0f922",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-877718244efe-tokenizer.json.metadata"
+        },
+        {
+          "caminho": ".cache/huggingface/download/vocabulary.txt.metadata",
+          "tamanho": 104,
+          "sha256": "31e9343d8267eedfb477acfc378f19b9721074da8a74ab0b0a56194fbf1baf44",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-31e9343d8267-vocabulary.txt.metadata"
+        },
+        {
+          "caminho": ".cache/huggingface/trees/536b0662742c02347bc0e980a01041f333bce120.json",
+          "tamanho": 867,
+          "sha256": "2c2a0eab9d9f5cb5b4585555f2dfd24e40ea4d6503560b99d2624c569be39b53",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-2c2a0eab9d9f-536b0662742c02347bc0e980a01041f333bce120.json"
+        },
+        {
+          "caminho": "config.json",
+          "tamanho": 2370,
+          "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-b55496ac7940-config.json"
+        },
+        {
+          "caminho": "model.bin",
+          "tamanho": 483546902,
+          "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-3e305921506d-model.bin"
+        },
+        {
+          "caminho": "tokenizer.json",
+          "tamanho": 2203239,
+          "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-fb7b63191e9b-tokenizer.json"
+        },
+        {
+          "caminho": "vocabulary.txt",
+          "tamanho": 459861,
+          "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-34ce3fe1c504-vocabulary.txt"
         }
       ]
     }
