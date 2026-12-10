@@ -1,8 +1,8 @@
 {
-  "versao": "conteudo-20261210-0020",
+  "versao": "conteudo-20261210-0243",
   "servidor": {
     "nome": "Alvorada RP",
-    "endereco": "127.0.0.1:27015"
+    "endereco": "16.5.6.139:27015"
   },
   "componentes": [
     {
