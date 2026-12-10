@@ -1,5 +1,5 @@
 {
-  "versao": "conteudo-20261209-2324",
+  "versao": "conteudo-20261210-0020",
   "servidor": {
     "nome": "Alvorada RP",
     "endereco": "127.0.0.1:27015"
@@ -1570,10 +1570,10 @@
       "pacote": true,
       "arquivos": [
         {
-          "caminho": "voz-81c8de07601d.zip",
-          "tamanho": 110525195,
-          "sha256": "81c8de07601d5f993a45a5e0ae18b23d4541b95446210daafd78e3194bf81044",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-81c8de07601d.zip",
+          "caminho": "voz-41d565c68a2f.zip",
+          "tamanho": 111386635,
+          "sha256": "41d565c68a2fdd6d7910f9caf823feb06892620d2a7475a0d86f8f27ad27ab17",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261210-0020/voz-41d565c68a2f.zip",
           "pacote": true
         }
       ]
@@ -1584,48 +1584,6 @@
       "destino": "app",
       "pasta": "voz/modelo",
       "arquivos": [
-        {
-          "caminho": ".cache/huggingface/.gitignore",
-          "tamanho": 1,
-          "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-684888c0ebb1-.gitignore"
-        },
-        {
-          "caminho": ".cache/huggingface/CACHEDIR.TAG",
-          "tamanho": 195,
-          "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-e8893e2dcb3f-CACHEDIR.TAG"
-        },
-        {
-          "caminho": ".cache/huggingface/download/config.json.metadata",
-          "tamanho": 104,
-          "sha256": "141c0e6851e888bf9fe61f6bff6336051c0dfd726edec809abad41b4c5035697",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-141c0e6851e8-config.json.metadata"
-        },
-        {
-          "caminho": ".cache/huggingface/download/model.bin.metadata",
-          "tamanho": 126,
-          "sha256": "fbb13e2d80b5b16ad50fc47abf037eacbe9295cf88e1be1b2b09f21f5e0b3e73",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-fbb13e2d80b5-model.bin.metadata"
-        },
-        {
-          "caminho": ".cache/huggingface/download/tokenizer.json.metadata",
-          "tamanho": 104,
-          "sha256": "877718244efe35b36f4115bc9a1341bdee140cd70cb4ca118df14d8172a0f922",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-877718244efe-tokenizer.json.metadata"
-        },
-        {
-          "caminho": ".cache/huggingface/download/vocabulary.txt.metadata",
-          "tamanho": 104,
-          "sha256": "31e9343d8267eedfb477acfc378f19b9721074da8a74ab0b0a56194fbf1baf44",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-31e9343d8267-vocabulary.txt.metadata"
-        },
-        {
-          "caminho": ".cache/huggingface/trees/536b0662742c02347bc0e980a01041f333bce120.json",
-          "tamanho": 867,
-          "sha256": "2c2a0eab9d9f5cb5b4585555f2dfd24e40ea4d6503560b99d2624c569be39b53",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2324/voz-modelo-2c2a0eab9d9f-536b0662742c02347bc0e980a01041f333bce120.json"
-        },
         {
           "caminho": "config.json",
           "tamanho": 2370,
