@@ -1,5 +1,5 @@
 {
-  "versao": "conteudo-20261212-0718",
+  "versao": "conteudo-20261212-2328",
   "servidor": {
     "nome": "Alvorada RP",
     "endereco": "16.5.6.139:27015"
@@ -10,14 +10,8 @@
       "nome": "ArcaneMP (cliente)",
       "destino": "app",
       "pasta": "arcanemp",
-      "versao": "1.17.3",
+      "versao": "1.18.1",
       "arquivos": [
-        {
-          "caminho": ".mafiahub/build-manifest.json",
-          "tamanho": 112344,
-          "sha256": "672879d96c745d34e915704ab61c753d73d0c595232e9b5b437f3ba3f7270b4d",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-672879d96c74-build-manifest.json"
-        },
         {
           "caminho": ".mafiahub/channel",
           "tamanho": 6,
@@ -26,15 +20,15 @@
         },
         {
           "caminho": "ArcaneMPClient.dll",
-          "tamanho": 45382144,
-          "sha256": "f263610d59888539e34d932dfb5d45ef568d94516aa4df4d8eabe0d412e1b4ea",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-f263610d5988-ArcaneMPClient.dll"
+          "tamanho": 45834240,
+          "sha256": "612e2d7b0cbf3c217d1cad6cfd34d74ffed4a19076de735c677fe8f16876ceba",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-2328/arcanemp-612e2d7b0cbf-ArcaneMPClient.dll"
         },
         {
           "caminho": "ArcaneMPLauncher.exe",
           "tamanho": 6665216,
-          "sha256": "e9c9dc3035045348d96d5d0101fde3db9e29e479a8484ad4965060e4bf458446",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-e9c9dc303504-ArcaneMPLauncher.exe"
+          "sha256": "d976544d9471249cb3a87176000bbd820cf7c8ed0fa52204ad60521c5947ee95",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-2328/arcanemp-d976544d9471-ArcaneMPLauncher.exe"
         },
         {
           "caminho": "FrameworkLoaderData.dll",
@@ -116,15 +110,15 @@
         },
         {
           "caminho": "files/paks/RemoteAvatar_P.ucas",
-          "tamanho": 100976,
-          "sha256": "ff9005cc4446d603b568397c523c7e5f54de4726be48140672fc8eca31fb01c0",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ff9005cc4446-RemoteAvatar_P.ucas"
+          "tamanho": 257920,
+          "sha256": "4fb8e872408296c17e267f187797123950497775b93f9705e6e6fea8d8e7661b",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-2328/arcanemp-4fb8e8724082-RemoteAvatar_P.ucas"
         },
         {
           "caminho": "files/paks/RemoteAvatar_P.utoc",
-          "tamanho": 1467,
-          "sha256": "8d64d43a3d10611f1ea9ed0ab1852120bc83082900323a5dc3c013609d5fc4a8",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-8d64d43a3d10-RemoteAvatar_P.utoc"
+          "tamanho": 1656,
+          "sha256": "d2d8c68f18ef4a115f3a454501ed325c8f388d089ba56570374a1607059bbf41",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-2328/arcanemp-d2d8c68f18ef-RemoteAvatar_P.utoc"
         },
         {
           "caminho": "fw_steam_api64.dll",
@@ -134,15 +128,15 @@
         },
         {
           "caminho": "hogwarts-gdk.patterns",
-          "tamanho": 33104,
-          "sha256": "1ed291c1856399b44dd427fa83032188c944d38e138274f225cbd764e9273576",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-1ed291c18563-hogwarts-gdk.patterns"
+          "tamanho": 33168,
+          "sha256": "c9ac0f4f0a1d92b300ce51afd95125eb39699770d7e07ebdcc03038e2e0dccb5",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-2328/arcanemp-c9ac0f4f0a1d-hogwarts-gdk.patterns"
         },
         {
           "caminho": "hogwarts.patterns",
-          "tamanho": 73008,
-          "sha256": "ed63bc5b6687d3f81dea155ed583fd3393c92201cdff0e1779cccc82543eecd5",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261209-2003/arcanemp-ed63bc5b6687-hogwarts.patterns"
+          "tamanho": 73936,
+          "sha256": "4c0b08e4fa15796bc87a47b26a84f7ba38ae414c6f888dc20d934025cd09b960",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-2328/arcanemp-4c0b08e4fa15-hogwarts.patterns"
         },
         {
           "caminho": "icudtl.dat",
