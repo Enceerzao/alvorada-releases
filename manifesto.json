@@ -1,5 +1,5 @@
 {
-  "versao": "conteudo-20261212-2328",
+  "versao": "conteudo-20261213-0202",
   "servidor": {
     "nome": "Alvorada RP",
     "endereco": "16.5.6.139:27015"
@@ -1564,10 +1564,10 @@
       "pacote": true,
       "arquivos": [
         {
-          "caminho": "voz-62435c85e69c.zip",
-          "tamanho": 113532125,
-          "sha256": "62435c85e69c3838bd195f0bc81e07bc1e67c66343d149a83d0380353783d0bb",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-0718/voz-62435c85e69c.zip",
+          "caminho": "voz-b075682f788b.zip",
+          "tamanho": 113540919,
+          "sha256": "b075682f788b43c2516ef94fda1679c7e8ce7f030a19858df33a5e4f762af6a4",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261213-0202/voz-b075682f788b.zip",
           "pacote": true
         }
       ]
