@@ -1,5 +1,5 @@
 {
-  "versao": "conteudo-20261215-1759",
+  "versao": "conteudo-20261215-2353",
   "servidor": {
     "nome": "Alvorada RP",
     "endereco": "jogaralvorada.com.br"
@@ -1557,6 +1557,32 @@
       ]
     },
     {
+      "id": "voz-modelo",
+      "nome": "Modelo de voz",
+      "destino": "app",
+      "pasta": "voz/modelo",
+      "arquivos": [
+        {
+          "caminho": "decoder_joint-model.int8.onnx",
+          "tamanho": 18309430,
+          "sha256": "c6ff05fd0e7babc0fce036421d3cc7f979cb2e64e3a7afcab95b29b39bc03c5d",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261215-2353/voz-modelo-c6ff05fd0e7b-decoder_joint-model.int8.onnx"
+        },
+        {
+          "caminho": "encoder-model.int8.onnx",
+          "tamanho": 654315598,
+          "sha256": "2c5ebaa2c0a67ef05cc20e794a0d61006d4733054d1f469b42c2a9aad0e40710",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261215-2353/voz-modelo-2c5ebaa2c0a6-encoder-model.int8.onnx"
+        },
+        {
+          "caminho": "vocab.txt",
+          "tamanho": 93939,
+          "sha256": "d58544679ea4bc6ac563d1f545eb7d474bd6cfa467f0a6e2c1dc1c7d37e3c35d",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261215-2353/voz-modelo-d58544679ea4-vocab.txt"
+        }
+      ]
+    },
+    {
       "id": "voz",
       "nome": "Magias por voz",
       "destino": "app",
@@ -1564,49 +1590,11 @@
       "pacote": true,
       "arquivos": [
         {
-          "caminho": "voz-9619eb8c8242.zip",
-          "tamanho": 113540833,
-          "sha256": "9619eb8c824245d5a94212cd1a6d2d27ecaf9a31e20c51830f40992acc92f2c1",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261213-0236/voz-9619eb8c8242.zip",
+          "caminho": "voz-7e805cf71aa7.zip",
+          "tamanho": 110804668,
+          "sha256": "7e805cf71aa79d47e21fe6399c9813fb57beebc81461f3f3c94d23c00d675ad9",
+          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261215-2353/voz-7e805cf71aa7.zip",
           "pacote": true
-        }
-      ]
-    },
-    {
-      "id": "voz-modelo",
-      "nome": "Modelo de voz",
-      "destino": "app",
-      "pasta": "voz/modelo",
-      "arquivos": [
-        {
-          "caminho": "config.json",
-          "tamanho": 2263,
-          "sha256": "b0253ea6c0d3bea6b1e19e91a02acfd3b53f4467362efcb5a3e6b16c9b3a9b7e",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-0718/voz-modelo-b0253ea6c0d3-config.json"
-        },
-        {
-          "caminho": "model.bin",
-          "tamanho": 1617884929,
-          "sha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-0718/voz-modelo-e76620f83d5f-model.bin"
-        },
-        {
-          "caminho": "preprocessor_config.json",
-          "tamanho": 340,
-          "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-0718/voz-modelo-7ccc62c6f276-preprocessor_config.json"
-        },
-        {
-          "caminho": "tokenizer.json",
-          "tamanho": 2710337,
-          "sha256": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-0718/voz-modelo-297b13372ac4-tokenizer.json"
-        },
-        {
-          "caminho": "vocabulary.json",
-          "tamanho": 1068114,
-          "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1",
-          "url": "https://github.com/Enceerzao/alvorada-releases/releases/download/conteudo-20261212-0718/voz-modelo-c69260f2ab26-vocabulary.json"
         }
       ]
     }
